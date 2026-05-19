@@ -1,0 +1,49 @@
+{
+  "_comment": "B站收藏夹长视频管理工具 - 配置（请修改为你自己的信息）",
+  "bilibili": {
+    "uid": "你的B站UID",
+    "cookies": {
+      "SESSDATA": "从浏览器Cookie中获取",
+      "bili_jct": "从浏览器Cookie中获取"
+    },
+    "default_fav_id": "你的默认收藏夹ID",
+    "trusted_ups": []
+  },
+  "filter": {
+    "min_duration_seconds": 600
+  },
+  "labels": {
+    "style_tags": [
+      "科普",
+      "解析",
+      "杂谈",
+      "教程",
+      "Vlog",
+      "影视解说",
+      "沙雕动画",
+      "游戏实况",
+      "音乐",
+      "书评影评",
+      "访谈",
+      "时政",
+      "历史",
+      "科技",
+      "搞笑",
+      "知识",
+      "人文",
+      "学习"
+    ],
+    "scene_tags": [
+      "通勤听",
+      "下饭看",
+      "专注学习",
+      "背景音",
+      "睡前看"
+    ]
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8899
+  },
+  "database": "bili_videos.db"
+}
